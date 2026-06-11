@@ -1,0 +1,317 @@
+{
+  "keys": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+  "cors": {
+    "origin": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.local.ts",
+    "allowMethods": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.local.ts",
+    "credentials": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.local.ts"
+  },
+  "security": {
+    "csrf": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.local.ts",
+      "type": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "ignoreJSON": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "useSession": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "sessionName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "headerName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "bodyName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "queryName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "rotateWhenInvalid": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "supportedRequests": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "refererWhiteList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieOptions": {
+        "signed": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+      }
+    },
+    "domainWhiteList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.local.ts",
+    "protocolWhiteList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+    "defaultMiddleware": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+    "xframe": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "hsts": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.local.js",
+      "maxAge": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "includeSubdomains": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "dta": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "methodnoallow": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "noopen": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "nosniff": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "referrerPolicy": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "xssProtection": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "csp": {
+      "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "policy": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "ssrf": {
+      "ipBlackList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "ipExceptionList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "hostnameExceptionList": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js",
+      "checkAddress": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+    }
+  },
+  "bodyParser": {
+    "jsonLimit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "formLimit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "textLimit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "strict": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "queryString": {
+      "arrayLimit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "depth": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "parameterLimit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "onerror": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "sequelize": {
+    "dialect": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "host": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "port": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "database": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "username": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "password": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "timezone": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "logging": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "define": {
+      "underscored": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts"
+    }
+  },
+  "jwt": {
+    "secret": "C:\\Users\\Luosj\\Desktop\\blog-backend\\config\\config.default.ts",
+    "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-jwt\\config\\config.default.js"
+  },
+  "session": {
+    "maxAge": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-session\\config\\config.default.js",
+    "key": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-session\\config\\config.default.js",
+    "httpOnly": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-session\\config\\config.default.js",
+    "encrypt": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-session\\config\\config.default.js",
+    "logValue": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-session\\config\\config.default.js"
+  },
+  "helper": {
+    "shtml": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-security\\config\\config.default.js"
+  },
+  "jsonp": {
+    "limit": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "callback": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "csrf": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-jsonp\\config\\config.default.js"
+  },
+  "onerror": {
+    "errorPageUrl": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-onerror\\config\\config.default.js",
+    "appErrorFilter": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-onerror\\config\\config.default.js",
+    "templatePath": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-onerror\\config\\config.default.js"
+  },
+  "i18n": {
+    "defaultLocale": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js",
+    "dirs": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js",
+    "queryField": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieField": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieDomain": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieMaxAge": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-i18n\\config\\config.default.js"
+  },
+  "watcher": {
+    "type": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-watcher\\config\\config.local.js",
+    "eventSources": {
+      "default": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-watcher\\config\\config.default.js",
+      "development": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-watcher\\config\\config.default.js"
+    }
+  },
+  "customLogger": {
+    "scheduleLogger": {
+      "consoleLevel": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-schedule\\config\\config.default.js",
+      "file": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-schedule\\config\\config.default.js"
+    }
+  },
+  "schedule": {
+    "directory": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-schedule\\config\\config.default.js"
+  },
+  "multipart": {
+    "mode": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "autoFields": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultCharset": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultParamCharset": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldNameSize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldSize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fields": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileSize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "files": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileExtensions": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "whitelist": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "allowArrayField": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "tmpdir": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+    "cleanSchedule": {
+      "cron": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js",
+      "disable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-multipart\\config\\config.default.js"
+    }
+  },
+  "development": {
+    "watchDirs": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js",
+    "ignoreDirs": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js",
+    "fastReady": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js",
+    "reloadOnDebug": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideDefault": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideIgnore": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-development\\config\\config.default.js"
+  },
+  "logrotator": {
+    "filesRotateByHour": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "hourDelimiter": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "filesRotateBySize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFileSize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFiles": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "rotateDuration": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxDays": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-logrotator\\config\\config.default.js"
+  },
+  "static": {
+    "prefix": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js",
+    "dir": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js",
+    "dynamic": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js",
+    "preload": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js",
+    "buffer": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js",
+    "maxFiles": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-static\\config\\config.default.js"
+  },
+  "view": {
+    "root": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-view\\config\\config.default.js",
+    "cache": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-view\\config\\config.local.js",
+    "defaultExtension": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-view\\config\\config.default.js",
+    "defaultViewEngine": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-view\\config\\config.default.js",
+    "mapping": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg-view\\config\\config.default.js"
+  },
+  "env": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "name": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "cookies": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "proxy": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "maxIpsCount": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "maxProxyCount": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "protocolHeaders": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "ipHeaders": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "hostHeaders": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "pkg": {
+    "name": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "version": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "private": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "scripts": {
+      "dev": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "debug": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "start": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "stop": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "test": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "dependencies": {
+      "bcryptjs": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "dotenv": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-cors": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-jwt": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-sequelize": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "mysql2": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "devDependencies": {
+      "@types/bcryptjs": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "@types/node": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-bin": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-scripts": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "egg-ts-helper": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "ts-node": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "typescript": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "baseDir": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "HOME": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "rundir": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "dump": {
+    "ignore": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "timing": {
+      "slowBootActionMinDuration": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "confusedConfigurations": {
+    "bodyparser": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "notFound": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "sitefile": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "middlewares": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "httpClient": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "notfound": {
+    "pageUrl": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "siteFile": {
+    "/favicon.ico": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "cacheControl": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "logger": {
+    "dir": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "env": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "level": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "consoleLevel": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "disableConsoleAfterReady": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "outputJSON": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "buffer": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "appLogName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "coreLogName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "agentLogName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "errorLogName": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "coreLogger": {
+      "consoleLevel": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.local.js"
+    },
+    "allowDebugAtProd": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "enablePerformanceTimer": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "enableFastContextLogger": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "httpclient": {
+    "enableDNSCache": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheLookupInterval": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheMaxLength": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "request": {
+      "timeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpAgent": {
+      "keepAlive": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpsAgent": {
+      "keepAlive": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    },
+    "useHttpClientNext": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "meta": {
+    "enable": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "logging": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "coreMiddleware": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "workerStartTimeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "serverTimeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+  "cluster": {
+    "listen": {
+      "path": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "port": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+      "hostname": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "clusterClient": {
+    "maxWaitTime": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js",
+    "responseTimeout": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+  },
+  "onClientError": "C:\\Users\\Luosj\\Desktop\\blog-backend\\node_modules\\egg\\config\\config.default.js"
+}

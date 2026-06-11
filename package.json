@@ -1,0 +1,30 @@
+{
+  "name": "blog-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "egg-bin dev",
+    "debug": "egg-bin debug",
+    "start": "egg-scripts start --daemon false",
+    "stop": "egg-scripts stop",
+    "test": "egg-bin test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.4.2",
+    "egg": "^3.34.0",
+    "egg-cors": "^3.0.1",
+    "egg-jwt": "^3.1.7",
+    "egg-sequelize": "^6.0.0",
+    "mysql2": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.2",
+    "@types/node": "^20.14.0",
+    "egg-bin": "^6.13.0",
+    "egg-scripts": "^3.1.0",
+    "egg-ts-helper": "^2.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.5.0"
+  }
+}

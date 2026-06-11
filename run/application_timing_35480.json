@@ -1,0 +1,626 @@
+[
+  {
+    "name": "Process Start",
+    "start": 1781162341075,
+    "end": 1781162341985,
+    "duration": 910,
+    "pid": 35480,
+    "index": 0
+  },
+  {
+    "name": "Application Start",
+    "start": 1781162341986,
+    "end": 1781162345137,
+    "duration": 3151,
+    "pid": 35480,
+    "index": 1
+  },
+  {
+    "name": "Load Plugin",
+    "start": 1781162341999,
+    "end": 1781162343221,
+    "duration": 1222,
+    "pid": 35480,
+    "index": 2
+  },
+  {
+    "name": "Load Config",
+    "start": 1781162343221,
+    "end": 1781162343381,
+    "duration": 160,
+    "pid": 35480,
+    "index": 3
+  },
+  {
+    "name": "Require(0) config/config.default.ts",
+    "start": 1781162343223,
+    "end": 1781162343284,
+    "duration": 61,
+    "pid": 35480,
+    "index": 4
+  },
+  {
+    "name": "Require(1) config/config.local.ts",
+    "start": 1781162343288,
+    "end": 1781162343293,
+    "duration": 5,
+    "pid": 35480,
+    "index": 5
+  },
+  {
+    "name": "Require(2) node_modules/egg-session/config/config.default.js",
+    "start": 1781162343297,
+    "end": 1781162343298,
+    "duration": 1,
+    "pid": 35480,
+    "index": 6
+  },
+  {
+    "name": "Require(3) node_modules/egg-security/config/config.default.js",
+    "start": 1781162343302,
+    "end": 1781162343303,
+    "duration": 1,
+    "pid": 35480,
+    "index": 7
+  },
+  {
+    "name": "Require(4) node_modules/egg-jsonp/config/config.default.js",
+    "start": 1781162343307,
+    "end": 1781162343309,
+    "duration": 2,
+    "pid": 35480,
+    "index": 8
+  },
+  {
+    "name": "Require(5) node_modules/egg-onerror/config/config.default.js",
+    "start": 1781162343311,
+    "end": 1781162343313,
+    "duration": 2,
+    "pid": 35480,
+    "index": 9
+  },
+  {
+    "name": "Require(6) node_modules/egg-i18n/config/config.default.js",
+    "start": 1781162343315,
+    "end": 1781162343317,
+    "duration": 2,
+    "pid": 35480,
+    "index": 10
+  },
+  {
+    "name": "Require(7) node_modules/egg-watcher/config/config.default.js",
+    "start": 1781162343319,
+    "end": 1781162343320,
+    "duration": 1,
+    "pid": 35480,
+    "index": 11
+  },
+  {
+    "name": "Require(8) node_modules/egg-schedule/config/config.default.js",
+    "start": 1781162343322,
+    "end": 1781162343323,
+    "duration": 1,
+    "pid": 35480,
+    "index": 12
+  },
+  {
+    "name": "Require(9) node_modules/egg-multipart/config/config.default.js",
+    "start": 1781162343325,
+    "end": 1781162343326,
+    "duration": 1,
+    "pid": 35480,
+    "index": 13
+  },
+  {
+    "name": "Require(10) node_modules/egg-development/config/config.default.js",
+    "start": 1781162343328,
+    "end": 1781162343330,
+    "duration": 2,
+    "pid": 35480,
+    "index": 14
+  },
+  {
+    "name": "Require(11) node_modules/egg-logrotator/config/config.default.js",
+    "start": 1781162343331,
+    "end": 1781162343332,
+    "duration": 1,
+    "pid": 35480,
+    "index": 15
+  },
+  {
+    "name": "Require(12) node_modules/egg-static/config/config.default.js",
+    "start": 1781162343334,
+    "end": 1781162343335,
+    "duration": 1,
+    "pid": 35480,
+    "index": 16
+  },
+  {
+    "name": "Require(13) node_modules/egg-view/config/config.default.js",
+    "start": 1781162343337,
+    "end": 1781162343337,
+    "duration": 0,
+    "pid": 35480,
+    "index": 17
+  },
+  {
+    "name": "Require(14) node_modules/egg-sequelize/config/config.default.js",
+    "start": 1781162343340,
+    "end": 1781162343341,
+    "duration": 1,
+    "pid": 35480,
+    "index": 18
+  },
+  {
+    "name": "Require(15) node_modules/egg-jwt/config/config.default.js",
+    "start": 1781162343344,
+    "end": 1781162343346,
+    "duration": 2,
+    "pid": 35480,
+    "index": 19
+  },
+  {
+    "name": "Require(16) node_modules/egg-cors/config/config.default.js",
+    "start": 1781162343348,
+    "end": 1781162343350,
+    "duration": 2,
+    "pid": 35480,
+    "index": 20
+  },
+  {
+    "name": "Require(17) node_modules/egg/config/config.default.js",
+    "start": 1781162343351,
+    "end": 1781162343353,
+    "duration": 2,
+    "pid": 35480,
+    "index": 21
+  },
+  {
+    "name": "Require(18) config/config.default.ts",
+    "start": 1781162343355,
+    "end": 1781162343355,
+    "duration": 0,
+    "pid": 35480,
+    "index": 22
+  },
+  {
+    "name": "Require(19) node_modules/egg-security/config/config.local.js",
+    "start": 1781162343358,
+    "end": 1781162343359,
+    "duration": 1,
+    "pid": 35480,
+    "index": 23
+  },
+  {
+    "name": "Require(20) node_modules/egg-watcher/config/config.local.js",
+    "start": 1781162343365,
+    "end": 1781162343366,
+    "duration": 1,
+    "pid": 35480,
+    "index": 24
+  },
+  {
+    "name": "Require(21) node_modules/egg-view/config/config.local.js",
+    "start": 1781162343373,
+    "end": 1781162343374,
+    "duration": 1,
+    "pid": 35480,
+    "index": 25
+  },
+  {
+    "name": "Require(22) node_modules/egg/config/config.local.js",
+    "start": 1781162343379,
+    "end": 1781162343380,
+    "duration": 1,
+    "pid": 35480,
+    "index": 26
+  },
+  {
+    "name": "Require(23) config/config.local.ts",
+    "start": 1781162343381,
+    "end": 1781162343381,
+    "duration": 0,
+    "pid": 35480,
+    "index": 27
+  },
+  {
+    "name": "Load extend/application.js",
+    "start": 1781162343382,
+    "end": 1781162343547,
+    "duration": 165,
+    "pid": 35480,
+    "index": 28
+  },
+  {
+    "name": "Require(24) node_modules/egg-session/app/extend/application.js",
+    "start": 1781162343383,
+    "end": 1781162343386,
+    "duration": 3,
+    "pid": 35480,
+    "index": 29
+  },
+  {
+    "name": "Require(25) node_modules/egg-security/app/extend/application.js",
+    "start": 1781162343387,
+    "end": 1781162343390,
+    "duration": 3,
+    "pid": 35480,
+    "index": 30
+  },
+  {
+    "name": "Require(26) node_modules/egg-jsonp/app/extend/application.js",
+    "start": 1781162343391,
+    "end": 1781162343402,
+    "duration": 11,
+    "pid": 35480,
+    "index": 31
+  },
+  {
+    "name": "Require(27) node_modules/egg-schedule/app/extend/application.js",
+    "start": 1781162343407,
+    "end": 1781162343424,
+    "duration": 17,
+    "pid": 35480,
+    "index": 32
+  },
+  {
+    "name": "Require(28) node_modules/egg-logrotator/app/extend/application.js",
+    "start": 1781162343428,
+    "end": 1781162343433,
+    "duration": 5,
+    "pid": 35480,
+    "index": 33
+  },
+  {
+    "name": "Require(29) node_modules/egg-view/app/extend/application.js",
+    "start": 1781162343437,
+    "end": 1781162343442,
+    "duration": 5,
+    "pid": 35480,
+    "index": 34
+  },
+  {
+    "name": "Require(30) node_modules/egg-jwt/app/extend/application.js",
+    "start": 1781162343443,
+    "end": 1781162343530,
+    "duration": 87,
+    "pid": 35480,
+    "index": 35
+  },
+  {
+    "name": "Load extend/request.js",
+    "start": 1781162343547,
+    "end": 1781162343586,
+    "duration": 39,
+    "pid": 35480,
+    "index": 36
+  },
+  {
+    "name": "Require(31) node_modules/egg/app/extend/request.js",
+    "start": 1781162343562,
+    "end": 1781162343567,
+    "duration": 5,
+    "pid": 35480,
+    "index": 37
+  },
+  {
+    "name": "Load extend/response.js",
+    "start": 1781162343586,
+    "end": 1781162343632,
+    "duration": 46,
+    "pid": 35480,
+    "index": 38
+  },
+  {
+    "name": "Require(32) node_modules/egg/app/extend/response.js",
+    "start": 1781162343607,
+    "end": 1781162343613,
+    "duration": 6,
+    "pid": 35480,
+    "index": 39
+  },
+  {
+    "name": "Load extend/context.js",
+    "start": 1781162343632,
+    "end": 1781162343759,
+    "duration": 127,
+    "pid": 35480,
+    "index": 40
+  },
+  {
+    "name": "Require(33) node_modules/egg-security/app/extend/context.js",
+    "start": 1781162343635,
+    "end": 1781162343661,
+    "duration": 26,
+    "pid": 35480,
+    "index": 41
+  },
+  {
+    "name": "Require(34) node_modules/egg-jsonp/app/extend/context.js",
+    "start": 1781162343663,
+    "end": 1781162343668,
+    "duration": 5,
+    "pid": 35480,
+    "index": 42
+  },
+  {
+    "name": "Require(35) node_modules/egg-i18n/app/extend/context.js",
+    "start": 1781162343671,
+    "end": 1781162343673,
+    "duration": 2,
+    "pid": 35480,
+    "index": 43
+  },
+  {
+    "name": "Require(36) node_modules/egg-multipart/app/extend/context.js",
+    "start": 1781162343677,
+    "end": 1781162343710,
+    "duration": 33,
+    "pid": 35480,
+    "index": 44
+  },
+  {
+    "name": "Require(37) node_modules/egg-view/app/extend/context.js",
+    "start": 1781162343715,
+    "end": 1781162343717,
+    "duration": 2,
+    "pid": 35480,
+    "index": 45
+  },
+  {
+    "name": "Require(38) node_modules/egg/app/extend/context.js",
+    "start": 1781162343723,
+    "end": 1781162343730,
+    "duration": 7,
+    "pid": 35480,
+    "index": 46
+  },
+  {
+    "name": "Load extend/helper.js",
+    "start": 1781162343759,
+    "end": 1781162343832,
+    "duration": 73,
+    "pid": 35480,
+    "index": 47
+  },
+  {
+    "name": "Require(39) node_modules/egg-security/app/extend/helper.js",
+    "start": 1781162343762,
+    "end": 1781162343794,
+    "duration": 32,
+    "pid": 35480,
+    "index": 48
+  },
+  {
+    "name": "Require(40) node_modules/egg/app/extend/helper.js",
+    "start": 1781162343808,
+    "end": 1781162343810,
+    "duration": 2,
+    "pid": 35480,
+    "index": 49
+  },
+  {
+    "name": "Load app.js",
+    "start": 1781162343833,
+    "end": 1781162343989,
+    "duration": 156,
+    "pid": 35480,
+    "index": 50
+  },
+  {
+    "name": "Require(41) node_modules/egg-session/app.js",
+    "start": 1781162343835,
+    "end": 1781162343836,
+    "duration": 1,
+    "pid": 35480,
+    "index": 51
+  },
+  {
+    "name": "Require(42) node_modules/egg-security/app.js",
+    "start": 1781162343839,
+    "end": 1781162343848,
+    "duration": 9,
+    "pid": 35480,
+    "index": 52
+  },
+  {
+    "name": "Require(43) node_modules/egg-onerror/app.js",
+    "start": 1781162343853,
+    "end": 1781162343893,
+    "duration": 40,
+    "pid": 35480,
+    "index": 53
+  },
+  {
+    "name": "Require(44) node_modules/egg-i18n/app.js",
+    "start": 1781162343895,
+    "end": 1781162343919,
+    "duration": 24,
+    "pid": 35480,
+    "index": 54
+  },
+  {
+    "name": "Require(45) node_modules/egg-watcher/app.js",
+    "start": 1781162343920,
+    "end": 1781162343940,
+    "duration": 20,
+    "pid": 35480,
+    "index": 55
+  },
+  {
+    "name": "Require(46) node_modules/egg-schedule/app.js",
+    "start": 1781162343941,
+    "end": 1781162343944,
+    "duration": 3,
+    "pid": 35480,
+    "index": 56
+  },
+  {
+    "name": "Require(47) node_modules/egg-multipart/app.js",
+    "start": 1781162343945,
+    "end": 1781162343948,
+    "duration": 3,
+    "pid": 35480,
+    "index": 57
+  },
+  {
+    "name": "Require(48) node_modules/egg-development/app.js",
+    "start": 1781162343949,
+    "end": 1781162343952,
+    "duration": 3,
+    "pid": 35480,
+    "index": 58
+  },
+  {
+    "name": "Require(49) node_modules/egg-logrotator/app.js",
+    "start": 1781162343953,
+    "end": 1781162343954,
+    "duration": 1,
+    "pid": 35480,
+    "index": 59
+  },
+  {
+    "name": "Require(50) node_modules/egg-static/app.js",
+    "start": 1781162343955,
+    "end": 1781162343957,
+    "duration": 2,
+    "pid": 35480,
+    "index": 60
+  },
+  {
+    "name": "Require(51) node_modules/egg-sequelize/app.js",
+    "start": 1781162343959,
+    "end": 1781162343960,
+    "duration": 1,
+    "pid": 35480,
+    "index": 61
+  },
+  {
+    "name": "Require(52) node_modules/egg-jwt/app.js",
+    "start": 1781162343961,
+    "end": 1781162343963,
+    "duration": 2,
+    "pid": 35480,
+    "index": 62
+  },
+  {
+    "name": "Require(53) node_modules/egg-cors/app.js",
+    "start": 1781162343964,
+    "end": 1781162343965,
+    "duration": 1,
+    "pid": 35480,
+    "index": 63
+  },
+  {
+    "name": "Require(54) app.ts",
+    "start": 1781162343968,
+    "end": 1781162343989,
+    "duration": 21,
+    "pid": 35480,
+    "index": 64
+  },
+  {
+    "name": "Before Start in node_modules/egg-watcher/lib/init.js:15:14",
+    "start": 1781162344002,
+    "end": 1781162345095,
+    "duration": 1093,
+    "pid": 35480,
+    "index": 65
+  },
+  {
+    "name": "Load \"Symbol(model)\" to Application",
+    "start": 1781162344501,
+    "end": 1781162344688,
+    "duration": 187,
+    "pid": 35480,
+    "index": 66
+  },
+  {
+    "name": "Before Start in node_modules/egg-sequelize/lib/loader.js:39:7",
+    "start": 1781162344690,
+    "end": 1781162345110,
+    "duration": 420,
+    "pid": 35480,
+    "index": 67
+  },
+  {
+    "name": "Before Start in app.ts:8:9",
+    "start": 1781162344691,
+    "end": 1781162345136,
+    "duration": 445,
+    "pid": 35480,
+    "index": 68
+  },
+  {
+    "name": "Load Service",
+    "start": 1781162344691,
+    "end": 1781162344777,
+    "duration": 86,
+    "pid": 35480,
+    "index": 69
+  },
+  {
+    "name": "Load \"service\" to Context",
+    "start": 1781162344691,
+    "end": 1781162344777,
+    "duration": 86,
+    "pid": 35480,
+    "index": 70
+  },
+  {
+    "name": "Load Middleware",
+    "start": 1781162344777,
+    "end": 1781162344991,
+    "duration": 214,
+    "pid": 35480,
+    "index": 71
+  },
+  {
+    "name": "Load \"middlewares\" to Application",
+    "start": 1781162344777,
+    "end": 1781162344979,
+    "duration": 202,
+    "pid": 35480,
+    "index": 72
+  },
+  {
+    "name": "Load Controller",
+    "start": 1781162344991,
+    "end": 1781162345039,
+    "duration": 48,
+    "pid": 35480,
+    "index": 73
+  },
+  {
+    "name": "Load \"controller\" to Application",
+    "start": 1781162344991,
+    "end": 1781162345039,
+    "duration": 48,
+    "pid": 35480,
+    "index": 74
+  },
+  {
+    "name": "Load Router",
+    "start": 1781162345039,
+    "end": 1781162345055,
+    "duration": 16,
+    "pid": 35480,
+    "index": 75
+  },
+  {
+    "name": "Require(55) app/router.ts",
+    "start": 1781162345041,
+    "end": 1781162345054,
+    "duration": 13,
+    "pid": 35480,
+    "index": 76
+  },
+  {
+    "name": "Before Start in node_modules/egg-core/lib/egg.js:328:10",
+    "start": 1781162345054,
+    "end": 1781162345067,
+    "duration": 13,
+    "pid": 35480,
+    "index": 77
+  }
+]
